@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Tapan Boruah 👋</h1>
-<h3 align="center">Mechanical Engineering student at NIT Andhra Pradesh · Robotics · Drones · CAD</h3>
+<h3 align="center">Mechanical Engineering student at NIT Arunachal Pradesh · Robotics · Drones · CAD</h3>
 
 <p align="center">
   <a href="https://tapanboruah.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
@@ -12,7 +12,7 @@
 
 ## 🧑‍🔧 About me
 
-- 🎓 B.Tech Mechanical Engineering (3rd year) at **NIT Andhra Pradesh**
+- 🎓 B.Tech Mechanical Engineering (3rd year) at **NIT Arunachal Pradesh**
 - 🤖 I build robots and drones end to end: CAD and 3D printing, electronics, control code and ROS 2 simulation
 - 🚁 Currently working on **HX-550**, a fully 3D-printed hexacopter frame designed in Python with CadQuery
 - 🔍 Looking for **robotics / mechatronics research internships (Summer 2027)**
