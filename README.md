@@ -14,7 +14,7 @@
 
 - 🎓 B.Tech Mechanical Engineering (3rd year) at **NIT Arunachal Pradesh**
 - 🤖 I build robots and drones end to end: CAD and 3D printing, electronics, control code and ROS 2 simulation
-- 🌐 Contributed to college websites: the official NIT Arunachal Pradesh site, the music club and the robotics club
+- 🌐 Built and contributed to websites for NIT Arunachal Pradesh, its music club and robotics club
 - 🚁 Intern at **NIELIT**: worked on UAV design for a surveillance drone
 - 🔍 Looking for **robotics / mechatronics research internships (Summer 2027)**
 - 🥁 Off the bench I play percussion: tabla, dhol, djembe and drums
@@ -26,9 +26,11 @@
 **UAV Design Intern** · NIELIT
 - Worked on the design of a surveillance drone
 
-**Web Developer** · NIT Arunachal Pradesh
-- Contributed to the official NIT Arunachal Pradesh website
-- Contributed to the websites of the college music club and robotics club (Yantronix), and several other college projects
+**Web Developer (contributor)** · NIT Arunachal Pradesh clubs and official website
+- Official NIT Arunachal Pradesh website
+- Music club website
+- Yantronix robotics club website ([repo](https://github.com/TapanBoruah/YANTRONIX-ROBO-CLUB-))
+- …and more
 
 ---
 
