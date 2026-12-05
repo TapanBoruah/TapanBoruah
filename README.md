@@ -14,9 +14,16 @@
 
 - 🎓 B.Tech Mechanical Engineering (3rd year) at **NIT Arunachal Pradesh**
 - 🤖 I build robots and drones end to end: CAD and 3D printing, electronics, control code and ROS 2 simulation
-- 🚁 Currently working on **HX-550**, a fully 3D-printed hexacopter frame designed in Python with CadQuery
+- 🚁 Intern at **NIELIT**: worked on UAV design for a surveillance drone
 - 🔍 Looking for **robotics / mechatronics research internships (Summer 2027)**
 - 🥁 Off the bench I play percussion: tabla, dhol, djembe and drums
+
+---
+
+## 💼 Experience
+
+**UAV Design Intern** · NIELIT
+- Worked on the design of a surveillance drone
 
 ---
 
