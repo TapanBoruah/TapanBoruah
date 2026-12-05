@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Tapan Boruah 👋</h1>
-<h3 align="center">Mechanical Engineering student at NIT Arunachal Pradesh · Robotics · Drones · CAD</h3>
+<h3 align="center">Mechanical Engineering student at NIT Arunachal Pradesh · CAD · CFD · Robotics · Drones</h3>
 
 <p align="center">
   <a href="https://tapanboruah.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
@@ -15,7 +15,7 @@
 - 🎓 B.Tech Mechanical Engineering (3rd year) at **NIT Arunachal Pradesh**
 - 🤖 I build robots and drones end to end: CAD and 3D printing, electronics, control code and ROS 2 simulation
 - 🌐 Built and contributed to websites for NIT Arunachal Pradesh, its music club and robotics club
-- 🚁 Intern at **NIELIT**: worked on UAV design for a surveillance drone
+- 🚁 Intern at **NIELIT**: CAD modelling and CFD analysis of a surveillance UAV
 - 🔍 Looking for **robotics / mechatronics research internships (Summer 2027)**
 - 🥁 Off the bench I play tabla, drums, piano, dholak, djembe, conga, bongo, darbuka, guitar, flute, harmonium and Assamese dhol, khol and nagara
 
@@ -24,7 +24,8 @@
 ## 💼 Experience
 
 **UAV Design Intern** · NIELIT
-- Worked on the design of a surveillance drone
+- CAD modelling of a surveillance UAV
+- CFD analysis of the UAV design
 
 **Web Developer (contributor)** · NIT Arunachal Pradesh clubs and official website
 - Official NIT Arunachal Pradesh website
@@ -50,6 +51,8 @@
 ## 🛠️ Skills
 
 **Mechanical & Design**<br/>
+![CAD Modelling](https://img.shields.io/badge/CAD_Modelling-0B5394?style=flat&logo=autodesk&logoColor=white)
+![CFD Analysis](https://img.shields.io/badge/CFD_Analysis-6A1B9A?style=flat)
 ![CadQuery](https://img.shields.io/badge/CadQuery-2C5D8F?style=flat&logo=python&logoColor=white)
 ![3D Printing](https://img.shields.io/badge/3D_Printing-PETG%20%2F%20PLA-F7931E?style=flat&logo=prusa3d&logoColor=white)
 
