@@ -17,7 +17,7 @@
 - 🌐 Built and contributed to websites for NIT Arunachal Pradesh, its music club and robotics club
 - 🚁 Intern at **NIELIT**: CAD modelling and CFD analysis of a surveillance UAV
 - 🔍 Looking for **robotics / mechatronics research internships (Summer 2027)**
-- 🥁 Off the bench I play tabla, drums, piano, dholak, djembe, conga, bongo, darbuka, guitar, flute, harmonium and Assamese dhol, khol and nagara
+- 🥁 Off the bench I play tabla and drums (percussionist)
 
 ---
 
