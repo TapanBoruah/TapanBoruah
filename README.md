@@ -51,7 +51,7 @@
 ## 🛠️ Skills
 
 **Mechanical & Design**<br/>
-![CAD Modelling](https://img.shields.io/badge/CAD_Modelling-0B5394?style=flat&logo=autodesk&logoColor=white)
+![CAD Modelling](https://img.shields.io/badge/CAD_Modelling-0B5394?style=flat)
 ![CFD Analysis](https://img.shields.io/badge/CFD_Analysis-6A1B9A?style=flat)
 ![CadQuery](https://img.shields.io/badge/CadQuery-2C5D8F?style=flat&logo=python&logoColor=white)
 ![3D Printing](https://img.shields.io/badge/3D_Printing-PETG%20%2F%20PLA-F7931E?style=flat&logo=prusa3d&logoColor=white)
